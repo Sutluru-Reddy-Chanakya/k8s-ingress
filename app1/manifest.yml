@@ -32,11 +32,12 @@ kind: Service
 metadata:
   name: app1
 spec:
-  clusterIP: None
   selector:
     # labels are used as selectors
     project: roboshop
-    component: frontend
+    tier: frontend
+    component: app1
+
     
   ports:
   - protocol: TCP
