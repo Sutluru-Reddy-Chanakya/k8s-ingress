@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: nginx
+  name: nginx-app2
   # these labels are replicaset labels
   labels:
     project: roboshop
